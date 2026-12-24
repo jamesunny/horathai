@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c0a2b">
+  <title>호라타이 HORATHAI — 태국 점성술 호라삿 타이</title>
+  <meta name="description" content="태어난 순간의 하늘을 그려 보는 태국 점성술, 호라삿 타이. 수리야얏으로 0 천왕성(므릿따유)부터 9 케투까지 열 개의 별과 12궁, 탄누락·탄누셋, 36점 궁합, 10년 대운, 오늘의 요일 운세를 무료로 봅니다.">
+  <meta property="og:title" content="호라타이 HORATHAI — 태국 점성술 호라삿 타이">
+  <meta property="og:description" content="0 천왕부터 9 케투까지 — 수리야얏으로 읽는 내 인생 차트와 두 사람의 궁합.">
+  <meta property="og:image" content="assets/art/og.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/art/hero.webp" fetchpriority="high">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="mark">☸</span>
+      <div><b>호라타이</b> <small>HORATHAI</small></div>
+    </div>
+    <button type="button" class="top-btn" id="topReset" title="처음부터">↺ 다시 보기</button>
+  </header>
+
+  <div class="screens" id="screens">
+    <!-- ══════════ HOME ══════════ -->
+    <section class="screen active" id="screen-home" data-screen="home">
+      <div class="hero">
+        <img class="hero-bg" src="assets/art/hero.webp" width="768" height="1344" alt="태국 황실 사원과 별자리 수레바퀴" fetchpriority="high" decoding="async">
+        <div class="hero-inner">
+          <span class="hero-kicker">✦ 0 천왕부터 9 케투까지 · 수리야얏 10행성</span>
+          <h1>호라타이<span>HORATHAI · ไทย astrology</span></h1>
+          <p>태어난 순간의 하늘을 그려 보는 태국 점성술, 호라삿 타이. 가입 없이 무료로 보고, 더 깊이 알고 싶을 때만 열어요.</p>
+          <div class="hero-cta">
+            <button type="button" class="btn" data-go="chart">내 인생 차트 보기</button>
+            <button type="button" class="btn ghost" data-go="compat">두 사람의 궁합</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="sec">
+        <div class="sec-head"><h2>✦ 무료 태국 사주</h2><span>가입 없이 바로</span></div>
+        <div class="mode-grid">
+          <button type="button" class="mode-card" data-go="chart">
+            <span class="mode-ico">🔮</span>
+            <span><b>내 인생 차트 보기 <span class="tag">무료</span></b><small>수리야얏 10행성 · 기질(겉/속) · 재물·직업·연애 · 올해 흐름 · 10년 대운</small></span>
+            <span class="arrow">›</span>
+          </button>
+          <button type="button" class="mode-card" data-go="compat">
+            <span class="mode-ico">💞</span>
+            <span><b>두 사람의 궁합 보기 <span class="tag">무료</span></b><small>36점 궁합 · 요일 바퀴 · 끌림과 부딪힘 · 앞으로 30일 데이트 좋은 날</small></span>
+            <span class="arrow">›</span>
+          </button>
+          <button type="button" class="mode-card" data-go="today">
+            <span class="mode-ico">🌙</span>
+            <span><b>오늘의 태국 요일 운세 <span class="tag">무료</span></b><small>8요일 별·색·동물과 탁사로 읽은 오늘의 색 + 미얀마 마하보테 미니 운세</small></span>
+            <span class="arrow">›</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="sec">
+        <div class="sec-head"><h2>✦ 더 깊이 보는 리포트</h2><span>심층 유료 · 50% 할인</span></div>
+        <div class="sec-sub">무료 차트로는 맛보기까지. 열두 달의 흐름과 여든 해 대운, 인연의 때와 재회의 가능성까지 한 장씩 펼쳐 드려요.</div>
+        <div class="report-list" id="homeReports"></div>
+      </div>
+
+      <div class="sec">
+        <div class="sec-head"><h2>✦ 호라삿 타이란?</h2><span>ไทย astrology</span></div>
+        <div class="faq">
+          <h3>사칙연산으로 별을 찾는, 천 년의 점성술</h3>
+          <p>태국 사람들이 인생의 중요한 결정을 앞두면 스님이나 호라삿 점성가를 찾아가 앞날을 묻습니다. 호라삿은 인도 점성술에 뿌리를 두고 천 년 넘게 독자적으로 발전했어요. 별의 <b>품위</b>와 <b>하우스의 조합</b>, 두 기둥을 정교하게 다듬어 직관적이면서도 날카로운 해석을 냅니다.</p>
+          <p><b>수리야얏(สุริยยาตร์)</b>은 더하기·빼기·곱하기·나누기만으로 행성의 자리를 구하는 태국 고유의 계산 체계예요. 이 앱은 수리야얏 아야남사를 경전 기준으로 적용해 항성 황도 좌표를 구하고, 12궁은 상승 별자리 전체를 1궁으로 두는 <b>홀사인</b>으로 나눕니다. 상승점만은 입력하신 위도·경도·시간대로 다시 계산해, 서울에서 태어났든 방콕에서 태어났든 12궁이 제자리에 놓이게 했어요.</p>
+          <p><b>0 천왕성(므릿따유)부터 9 케투</b>까지 열 개의 별 — 1 태양, 2 달, 3 화성, 4 수성, 5 목성, 6 금성, 7 토성, 8 라후, 9 케투, 그리고 0번 므릿따유(천왕성). 서양과 달리 0번은 공허와 소멸, 파괴의 별로 읽습니다.</p>
+          <p><b>겉과 속을 나눠 보는 탄누락·탄누셋</b> — 겉으로 보이는 모습은 탄누락(상승점 별자리의 지배성), 실제로 생각하고 움직이는 속마음은 탄누셋으로 읽어요. 물병자리의 지배성을 라후로 보는 것도 호라삿만의 방식입니다.</p>
+          <p><b>하루의 경계는 일출 여섯 시</b> — 자정이 아니라 06:00에 날이 바뀌므로, 새벽 0~6시에 태어나신 분은 전날 요일로 계산합니다. 수요일은 낮과 밤(라후)으로 나뉘어 별이 여덟 개가 돼요.</p>
+          <details><summary>태어난 시간을 모르면 못 보나요?</summary><p>호라삿은 태어난 순간의 상승점을 기준으로 12궁을 나누기 때문에, 시간이 한 시간만 달라져도 결과가 크게 바뀝니다. 다만 이 앱에서는 시간을 모르실 때 정오 12:00 기준으로 계산해 드려요 — 기질·재물·직업·연애는 참고할 수 있고, 상승점과 12궁은 정오 기준이니 출생증명서·아기수첩·가족의 기억을 확인해 보세요.</p></details>
+          <details><summary>양력만 되나요? 음력 생일만 아는데요</summary><p>양력(서기)만 지원합니다. 음력 생일만 알고 있다면 양력으로 변환한 날짜를 넣어 주세요.</p></details>
+          <details><summary>도시 목록에 태어난 곳이 없어요</summary><p>목록에 없다면 가장 가까운 도시를 골라 주세요. 가까운 거리는 차트에 거의 영향을 주지 않습니다. 도시까지 필요 없고 나라의 시간대만 맞으면 요일과 달 계산이 정확해집니다.</p></details>
+          <details><summary>운세 결과는 얼마나 믿을 수 있나요?</summary><p>이 앱은 태국 전통 호라삿 타이의 계산 규칙과 해석 틀을 재미있게 풀어낸 오락·자기성찰용 콘텐츠입니다. 계산은 정해진 규칙을 따르지만, 결과가 인생을 확정하지는 않습니다. 중요한 결정은 반드시 본인의 판단과 책임으로 내려 주세요.</p></details>
+        </div>
+      </div>
+      <div class="foot">© 2026 HORATHAI · 태국 점성술 호라삿 타이<br>입력한 생년월일은 이 기기(브라우저)에서만 계산되며 서버로 보내지 않습니다.</div>
+    </section>
+
+    <!-- ══════════ CHART ══════════ -->
+    <section class="screen" id="screen-chart" data-screen="chart">
+      <div id="chartInput">
+        <div class="form-card">
+          <h2>내 인생 차트 보기</h2>
+          <p class="hint">태어난 양력 날짜와 시간, 태어난 곳을 골라 주세요. 수리야얏으로 열 개의 별과 상승점을 계산해 드립니다.</p>
+          <div class="field">
+            <label for="chartName">이름·별명 <span class="opt">(선택 · 비워 두면 "나")</span></label>
+            <input class="inp" id="chartName" type="text" maxlength="20" placeholder="나" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="chartDate">양력 생년월일</label>
+            <input class="inp" id="chartDate" type="date" min="1900-01-01" max="2026-12-31" value="1990-05-20">
+          </div>
+          <div class="field">
+            <label>태어난 시간 <span class="opt">(24시간제)</span></label>
+            <div class="row">
+              <select class="inp" id="chartHour" aria-label="시"></select>
+              <select class="inp" id="chartMinute" aria-label="분"></select>
+            </div>
+            <label class="check-line"><input type="checkbox" id="chartUnknownTime"> 태어난 시간을 몰라요 <span class="opt">(정오 12:00 기준)</span></label>
+            <div class="tip-box">💡 태국식으로 하루는 <b>일출 06:00</b>에 바뀌어요. 새벽 0~6시에 태어났다면 전날 요일이고, 수요일은 낮(06~18시)과 밤(라후)으로 나뉩니다.</div>
+          </div>
+          <div class="field">
+            <label>성별 <span class="opt">(10년 대운의 순행·역행 방향에 사용)</span></label>
+            <div class="chips" id="chartGender">
+              <button type="button" class="chip on" data-g="M">남성</button>
+              <button type="button" class="chip" data-g="F">여성</button>
+            </div>
+          </div>
+          <div class="field">
+            <label>태어난 곳 <span class="opt">(목록에 없으면 가장 가까운 도시)</span></label>
+            <button type="button" class="city-pick" id="chartCityBtn"><span id="chartCityLabel">🇰🇷 서울 · 대한민국</span><span class="cc">변경 ▾</span></button>
+            <div class="city-list" id="chartCityList">
+              <div style="padding:8px"><input class="inp" id="chartCitySearch" type="search" placeholder="도시 검색 (한글/영문)" autocomplete="off"></div>
+              <div id="chartCityOptions"></div>
+            </div>
+          </div>
+          <div class="form-actions"><button type="button" class="btn block" id="chartSubmit">✦ 차트 그리기</button></div>
+        </div>
+      </div>
+
+      <div id="chartResult" style="display:none">
+        <div class="summary-card" id="chartSummary"></div>
+        <div class="stage-wrap">
+          <div id="astroStage"></div>
+          <span class="stage-hint">점성가를 탭해 보세요 ✨</span>
+          <div class="stage-bubble" id="stageBubble"></div>
+        </div>
+        <div class="planet-table" id="chartPlanets"></div>
+        <div id="chartFree"></div>
+        <div class="sec">
+          <div class="sec-head"><h2>✦ 심층 리포트</h2><span>잠금 · 무료 미리보기</span></div>
+          <div class="report-list" id="chartReports"></div>
+        </div>
+        <div style="padding:0 14px 14px"><button type="button" class="btn ghost block" id="chartAgain">다른 생년월일로 다시 보기</button></div>
+      </div>
+    </section>
+
+    <!-- ══════════ COMPAT ══════════ -->
+    <section class="screen" id="screen-compat" data-screen="compat">
+      <div id="compatInput">
+        <div class="form-card">
+          <h2>두 사람의 궁합 보기</h2>
+          <p class="hint">두 분의 달과 별을 겹쳐 보는 태국식 궁합 — 36점 궁합, 요일 바퀴, 끌림과 부딪힘, 그리고 앞으로 30일 데이트 좋은 날까지.</p>
+          <div class="two-col">
+            <div class="person-card a">
+              <h3>🙋 나</h3>
+              <div class="field"><label for="caName">이름·별명 <span class="opt">(선택)</span></label><input class="inp" id="caName" type="text" maxlength="20" placeholder="나" autocomplete="off"></div>
+              <div class="field"><label for="caDate">생년월일 (양력)</label><input class="inp" id="caDate" type="date" min="1900-01-01" max="2026-12-31" value="1990-05-20"></div>
+              <div class="field"><label>태어난 시간 (24시간)</label><input class="inp" id="caTime" type="time" value="14:30"></div>
+              <label class="check-line"><input type="checkbox" id="caUnknown"> 시간 모름 <span class="opt">(정오 기준)</span></label>
+            </div>
+            <div class="person-card b">
+              <h3>💗 상대</h3>
+              <div class="field"><label for="cbName">이름·별명 <span class="opt">(선택)</span></label><input class="inp" id="cbName" type="text" maxlength="20" placeholder="상대" autocomplete="off"></div>
+              <div class="field"><label for="cbDate">생년월일 (양력)</label><input class="inp" id="cbDate" type="date" min="1900-01-01" max="2026-12-31" value="1992-11-02"></div>
+              <div class="field"><label>태어난 시간 (24시간)</label><input class="inp" id="cbTime" type="time" value="09:15"></div>
+              <label class="check-line"><input type="checkbox" id="cbUnknown"> 시간 모름 <span class="opt">(정오 기준)</span></label>
+            </div>
+          </div>
+          <div class="tip-box">💡 이름은 별명으로 넣어도 돼요. 결과 카드와 공유 문구에 넣은 이름이 그대로 나오고, 비워 두면 <b>"나"·"상대"</b>로 표시됩니다.<br>💡 시간을 모르면 정오 12:00 기준으로 계산해요. 36점 궁합은 달의 위치로 보기 때문에 하루 안에서는 크게 변하지 않지만, <b>새벽 0~6시 출생</b>이라면 태국식 일출 06:00 경계로 요일이 전날이 되어 <b>요일 궁합이 달라지니</b> 대략이라도 넣어 주세요. 태어난 곳은 서울 기준이에요.</div>
+          <div class="form-actions" style="margin-top:12px"><button type="button" class="btn ruby block" id="compatSubmit">💞 궁합 보기</button></div>
+        </div>
+      </div>
+
+      <div id="compatResult" style="display:none">
+        <div class="score-hero" id="compatHero"></div>
+        <div class="sec-head" style="padding:0 18px"><h2>① 36점 궁합 · 아슈타쿠타</h2><span>8항목 · 36점 만점</span></div>
+        <div class="sec-sub" style="padding:0 18px">두 사람의 달이 든 별자리(라시)와 별(낙샤트라)로 8가지를 점수로 매겨요. 18점 이상이면 양호, 25점 이상이면 아주 잘 맞는 편. 바쿠트(생활 흐름)와 나디(체질)는 배점이 커서 둘 중 하나가 0점이면 총점이 크게 떨어지는데, 이건 "안 맞는다"가 아니라 "리듬을 맞춰 가면 된다"는 뜻이에요.</div>
+        <div id="compatKoota"></div>
+        <div id="compatWheel"></div>
+        <div class="sec-head" style="padding:0 18px"><h2>③ 끌림과 부딪힘</h2><span>행성 각도 5포인트</span></div>
+        <div class="sec-sub" style="padding:0 18px">금성·화성이 닿으면 설렘이, 달끼리 닿으면 편안함이, 90°·180°로 만나면 서로를 자극하는 긴장이 생겨요.</div>
+        <div id="compatAttract"></div>
+        <div class="sec-head" style="padding:0 18px"><h2>④ 앞으로 30일 데이트 좋은 날</h2><span>오늘부터 30일</span></div>
+        <div class="sec-sub" style="padding:0 18px">그날 달이 지나는 별자리와 두 사람의 금성·달, 요일의 탁사 자리, 낙샤트라 타라를 합쳐 고른 날이에요.</div>
+        <div class="date-scroll" id="compatDates"></div>
+        <div class="share-card" id="compatShare"></div>
+        <div class="locked-banner" id="compatUpsell"></div>
+        <div style="padding:0 14px 14px"><button type="button" class="btn ghost block" id="compatAgain">다른 사람으로 다시 보기</button></div>
+      </div>
+    </section>
+
+    <!-- ══════════ TODAY ══════════ -->
+    <section class="screen" id="screen-today" data-screen="today">
+      <div class="sec-head" style="padding:6px 18px 0"><h2>✦ 오늘의 태국 요일 운세</h2><span>วันนี้</span></div>
+      <div class="today-hero" id="todayHero"></div>
+      <div class="taksa-colors" id="todayColors"></div>
+      <div class="sec" style="padding-top:0"><div class="tip-box" id="todaySmall"></div></div>
+      <div class="sec-head" style="padding:12px 18px 6px"><h2>✦ 내 요일로 보기</h2><span>태어난 요일을 골라 보세요</span></div>
+      <div class="weekday-grid" id="weekdayGrid"></div>
+      <div class="weekday-detail" id="weekdayDetail"></div>
+      <div class="sec-head" style="padding:12px 18px 6px"><h2>✦ 미얀마 마하보테 미니 운세</h2><span>Mahabote · 재미 요소</span></div>
+      <div class="form-card" style="margin-top:0">
+        <p class="hint">미얀마의 옛 점성술 마하보테는 태어난 해와 요일로 일곱 집에 별을 펼쳐요. 생년월일을 넣으면 나의 유형과 별의 집을 보여 드려요.</p>
+        <div class="row">
+          <input class="inp" id="mbDate" type="date" min="1900-01-01" max="2026-12-31" value="1990-05-20" aria-label="마하보테 생년월일">
+          <button type="button" class="btn small emerald" id="mbBtn" style="flex:0 0 auto">보기</button>
+        </div>
+        <div id="mbResult" style="margin-top:10px"></div>
+      </div>
+      <div class="foot">요일 색·동물·탁사는 태국 전통 상징이며, 운세 문구는 재미와 자기성찰을 위한 콘텐츠입니다.</div>
+    </section>
+  </div>
+
+  <nav class="bottomnav" aria-label="주요 메뉴">
+    <button type="button" class="navbtn active" data-nav="home"><i>🏠</i>홈</button>
+    <button type="button" class="navbtn" data-nav="chart"><i>🔮</i>차트</button>
+    <button type="button" class="navbtn" data-nav="compat"><i>💞</i>궁합</button>
+    <button type="button" class="navbtn" data-nav="today"><i>🌙</i>오늘</button>
+  </nav>
+
+  <!-- 결제/잠금해제 시트 -->
+  <div class="modal-back" id="sheetBack" aria-hidden="true">
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+      <div class="sheet-grab"></div>
+      <div class="sheet-head">
+        <span class="em" id="sheetEmoji">💘</span>
+        <div><h2 id="sheetTitle">리포트</h2><p id="sheetSub"></p></div>
+        <button type="button" class="sheet-close" id="sheetClose" aria-label="닫기">✕</button>
+      </div>
+      <div class="sheet-banner" id="sheetBanner"></div>
+      <ul class="sheet-sample" id="sheetSample"></ul>
+      <div class="sheet-price" id="sheetPrice"></div>
+      <div class="pay-methods" id="sheetPay"></div>
+      <p class="pay-note">🔒 결제는 이 기기에서만 진행되며, PG(카카오페이·토스페이·카드·휴대폰) 연동 훅이 준비되어 있습니다. 지금은 정식 결제 오픈 전으로, 아래 체험용 프로모 코드를 입력하면 전체 리포트를 바로 열람할 수 있어요.</p>
+      <button type="button" class="btn block" id="sheetPayBtn">결제하고 리포트 열기</button>
+      <div class="promo-row">
+        <input class="inp" id="sheetPromo" type="text" placeholder="프로모 코드" autocomplete="off" aria-label="프로모 코드">
+        <button type="button" class="btn small ghost" id="sheetPromoBtn" style="flex:0 0 auto">코드 적용</button>
+      </div>
+      <p class="promo-hint">체험 코드: <b>HORATHAI</b></p>
+      <p class="sheet-msg" id="sheetMsg"></p>
+    </div>
+  </div>
+
+  <!-- 리포트 뷰어 -->
+  <div class="modal-back report-modal" id="reportBack" aria-hidden="true">
+    <div class="report-view" role="dialog" aria-modal="true" aria-labelledby="rvTitle">
+      <div class="rv-top"><h2 id="rvTitle">리포트</h2><button type="button" class="sheet-close" id="reportClose" aria-label="닫기">✕</button></div>
+      <div id="reportBody"></div>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<script src="vendor/phaser.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

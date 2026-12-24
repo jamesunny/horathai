@@ -1,0 +1,16 @@
+HORATHAI (호라타이) — NOTICE
+
+This project re-implements classical Thai Suriyayatra (สุริยยาตร์) / Manat
+planet-position and ascendant (อันโตนาทีสามัญ) arithmetic for the web.
+The formulas and reference tables were studied from:
+
+  suriyayatra — https://github.com/Lucifer-911GT/suriyayatra
+  Copyright (c) 2026 Lucifer-911GT
+  Licensed under the Apache License, Version 2.0
+  https://www.apache.org/licenses/LICENSE-2.0
+
+The Ashtakoota (36-point), Taksa (ทักษา), weekday-wheel, Mahabote and
+10-year cycle interpretations follow traditional published tables and are
+provided for entertainment and self-reflection.
+
+Phaser 3 — MIT License — https://phaser.io
