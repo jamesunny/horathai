@@ -53,8 +53,9 @@
 | `hero.webp` | 타이틀/홈 히어로 배경 (preload, fetchpriority=high) | 768×1344 |
 | `astrologer.webp` | 메인 호라삿 점성가 캐릭터 (Phaser 메달리온) | 640×640 |
 | `couple.webp` | 궁합 커플·신수 일러스트 | 720×987 |
-| `report-love.webp` · `report-wealth.webp` · `report-career.webp` · `report-dayun.webp` · `report-reunion.webp` | 리포트 배너 | 640×366 |
-| `og.webp` | OG 공유 카드 | 1200×630 |
+| `report-love.webp` · `report-wealth.webp` · `report-career.webp` | 리포트 배너 (연꽃·황금 항아리·가루다) | 640×366 |
+| `report-dayun.webp` · `report-reunion.webp` | 리포트 배너 — Higgsfield 히어로/커플 원화에서 16:9로 크롭 (Higgsfield 무제한 크레딧 소진 후 남은 3장은 기존 Higgsfield 원화를 크롭해 제작) | 640×360 |
+| `og.webp` | OG 공유 카드 (히어로 상단 와이드 크롭) | 1200×630 |
 
 히어로는 `<link rel="preload" as="image" fetchpriority="high">`, 나머지 DOM 이미지는 `loading="lazy" decoding="async"` + 고정 `width/height`(CLS 0).
 

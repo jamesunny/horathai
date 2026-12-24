@@ -431,6 +431,7 @@ function renderCompatResult() {
   const { koota, wheel, attr, picks, names, chartA, chartB } = state.compat;
   const na = esc(names.a), nb = esc(names.b);
   $('#compatHero').innerHTML = `
+    <div class="compat-art"><img src="assets/art/couple.webp" width="720" height="987" loading="lazy" decoding="async" alt="인연의 실로 이어진 두 사람과 태국 별자리 수레바퀴"></div>
     <div class="names">${na}<span class="heart">♥</span>${nb}</div>
     <div class="big">${koota.total}<small> / 36</small></div>
     <div class="grade">${koota.grade.label}</div>
