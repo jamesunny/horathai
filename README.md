@@ -82,8 +82,10 @@ assets/art/*.webp             Higgsfield 아트 (원본 PNG/WebP: assets/art-src
 ```
 
 ## 검증
-- 로컬 E2E `python3 tools/test_flow.py` — 390×844 / 390×660 / 데스크톱 1320×900, 콘솔·페이지 에러 0, 이미지 200 OK.
-- 라이브 스모크 `python3 tools/test_live.py https://horathai.vercel.app/`.
+- **수리야얏 기준표 대조 10/10 일치** — 2026-12-01 24:00 방콕(จ.ศ. 1388) 태국 역서 기준표와 10행성 황경(호분) 완전 일치(해·달·화·수·목·금·토·라후·케투·므릿따유).
+- 상승점은 같은 시각 서울 16°24′ vs 방콕 27°54′처럼 입력 도시에 따라 달라짐, 새벽 05:30은 전날(월요일)·06:30은 당일(화요일), 수요일 19:00은 수요일 밤(라후 8) 확인.
+- 로컬 E2E `python3 tools/test_flow.py` — 74/74 통과, 390×844 / 390×660 / 데스크톱 1320×900, 콘솔·페이지 에러 0, 이미지 200 OK.
+- 라이브 스모크 `python3 tools/test_live.py https://horathai.vercel.app/` — Vercel 23/23 · GitHub Pages 23/23 통과.
 
 ## 계산 참고
 - 수리야얏·마낫 공식은 태국 고전 공식을 구현한 오픈소스 `suriyayatra`(Apache-2.0, Lucifer-911GT)를 참고해 이 앱용으로 이식·확장했습니다(`NOTICE` 참조).
